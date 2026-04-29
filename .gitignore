@@ -1,5 +1,1 @@
 chest_xray/
-weights_fine_tuning.pth
-venv_rnn/
-*.pth
-**/.ipynb_checkpoints/
